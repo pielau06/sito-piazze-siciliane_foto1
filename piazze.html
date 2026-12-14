@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Piazze di Sicilia — Piazze</title>
+  <meta name="description" content="Sito sulle piazze siciliane: home, lista piazze e pagine dedicate." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+<header class="header">
+  <div class="container">
+    <div class="header__inner">
+      <a class="brand" href="index.html" aria-label="Vai alla Home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span>Piazze di Sicilia</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigazione principale">
+        <a href="index.html">Home</a>
+        <a href="piazze.html" aria-current="page">Piazze</a>
+        <a href="attivita.html">Attività</a>
+      </nav>
+
+      <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-mobile">
+        <span aria-hidden="true">☰</span>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <div id="nav-mobile" class="mobile" data-nav-mobile aria-label="Menu mobile">
+      <a href="index.html">Home</a>
+      <a href="piazze.html" aria-current="page">Piazze</a>
+      <a href="attivita.html">Attività</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenuto">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__wrap reveal">
+        <img class="page-hero__img" src="img/hero.jpg" alt="Lista delle piazze siciliane" />
+        <div class="page-hero__overlay"></div>
+        <div class="page-hero__content">
+          <div>
+            <h1>Le 4 piazze selezionate</h1>
+            <p>Una panoramica rapida: clicca su ogni card per aprire la scheda completa della piazza.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="grid">
+        <a class="card reveal" data-tilt href="pretoria-palermo.html">
+          <img class="card__img" src="img/pretoria-palermo-card.jpg" alt="Piazza Pretoria" />
+          <div class="card__body">
+            <div class="card__top"><span class="pill">Palermo</span><span class="pill">Fontana</span></div>
+            <h3 class="card__title">Piazza Pretoria</h3>
+            <p class="card__text">Scenografia d’acqua e pietra tra palazzi storici.</p>
+            <div class="card__actions"><span class="btn btn--primary" style="padding:10px 14px">Apri scheda</span><span aria-hidden="true">→</span></div>
+          </div>
+        </a>
+
+        <a class="card reveal" data-tilt href="duomo-catania.html">
+          <img class="card__img" src="img/duomo-catania-card.jpg" alt="Piazza del Duomo di Catania" />
+          <div class="card__body">
+            <div class="card__top"><span class="pill">Catania</span><span class="pill">Liotru</span></div>
+            <h3 class="card__title">Piazza del Duomo</h3>
+            <p class="card__text">Il cuore lavico-barocco della città.</p>
+            <div class="card__actions"><span class="btn btn--primary" style="padding:10px 14px">Apri scheda</span><span aria-hidden="true">→</span></div>
+          </div>
+        </a>
+
+        <a class="card reveal" data-tilt href="duomo-ortigia.html">
+          <img class="card__img" src="img/duomo-ortigia-card.jpg" alt="Piazza Duomo Ortigia" />
+          <div class="card__body">
+            <div class="card__top"><span class="pill">Siracusa</span><span class="pill">Barocco</span></div>
+            <h3 class="card__title">Piazza Duomo</h3>
+            <p class="card__text">Eleganza barocca a due passi dal mare.</p>
+            <div class="card__actions"><span class="btn btn--primary" style="padding:10px 14px">Apri scheda</span><span aria-hidden="true">→</span></div>
+          </div>
+        </a>
+
+        <a class="card reveal" data-tilt href="ix-aprile-taormina.html">
+          <img class="card__img" src="img/ix-aprile-taormina-card.jpg" alt="Piazza IX Aprile Taormina" />
+          <div class="card__body">
+            <div class="card__top"><span class="pill">Taormina</span><span class="pill">Vista</span></div>
+            <h3 class="card__title">Piazza IX Aprile</h3>
+            <p class="card__text">Terrazza panoramica su mare ed Etna.</p>
+            <div class="card__actions"><span class="btn btn--primary" style="padding:10px 14px">Apri scheda</span><span aria-hidden="true">→</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__image-wrap">
+      <img src="img/footer-natura.jpg" alt="Immagine decorativa" class="footer__image-full">
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

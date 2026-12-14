@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Piazze di Sicilia — Home</title>
+  <meta name="description" content="Sito sulle piazze siciliane: home, lista piazze e pagine dedicate." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+<header class="header">
+  <div class="container">
+    <div class="header__inner">
+      <a class="brand" href="index.html" aria-label="Vai alla Home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span>Piazze di Sicilia</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigazione principale">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="piazze.html">Piazze</a>
+        <a href="attivita.html">Attività</a>
+      </nav>
+
+      <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-mobile">
+        <span aria-hidden="true">☰</span>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <div id="nav-mobile" class="mobile" data-nav-mobile aria-label="Menu mobile">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="piazze.html">Piazze</a>
+      <a href="attivita.html">Attività</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenuto">
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero__card reveal">
+        <img class="hero__img" src="img/hero.jpg" alt="Piazze siciliane: panorama urbano" />
+        <div class="hero__overlay"></div>
+
+        <div class="particles" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="hero__content">
+          <div class="hero__content-inner">
+            <div class="kicker">
+              <span class="kicker__dot" aria-hidden="true"></span>
+              Barocco • Mare • Pietra lavica
+            </div>
+
+            <h1>Scopri le piazze più iconiche di Sicilia</h1>
+            <p>
+              Da Palermo a Taormina: quattro piazze simbolo dove si incontrano architettura, storia e vita quotidiana.
+              Clicca sulle card per aprire la scheda dedicata.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#piazze">Esplora le piazze</a>
+              <a class="btn" href="attivita.html">Cosa fare</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="piazze" class="section section--soft">
+    <div class="container">
+      <div class="section__head reveal">
+        <div>
+          <h2 class="section__title">Piazze in primo piano</h2>
+          <p class="section__desc">Card interattive: clicca per aprire la pagina completa della piazza.</p>
+        </div>
+        <a class="btn" href="piazze.html">Vedi tutte</a>
+      </div>
+
+      <div class="grid">
+        <a class="card reveal" data-tilt href="pretoria-palermo.html">
+          <img class="card__img" src="img/pretoria-palermo-card.jpg" alt="Anteprima Piazza Pretoria" />
+          <div class="card__body">
+            <div class="card__top">
+              <span class="pill">Palermo</span>
+              <span class="pill">Fontana</span>
+            </div>
+            <h3 class="card__title">Piazza Pretoria</h3>
+            <p class="card__text">La “piazza della Vergogna”: fontane scenografiche e palazzi storici.</p>
+            <div class="card__actions">
+              <span class="btn btn--primary" style="padding:10px 14px">Scopri di più</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card reveal" data-tilt href="duomo-catania.html">
+          <img class="card__img" src="img/duomo-catania-card.jpg" alt="Anteprima Piazza del Duomo di Catania" />
+          <div class="card__body">
+            <div class="card__top">
+              <span class="pill">Catania</span>
+              <span class="pill">Lavica</span>
+            </div>
+            <h3 class="card__title">Piazza del Duomo</h3>
+            <p class="card__text">Barocco e pietra lavica con la Fontana dell’Elefante (Liotru).</p>
+            <div class="card__actions">
+              <span class="btn btn--primary" style="padding:10px 14px">Scopri di più</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card reveal" data-tilt href="duomo-ortigia.html">
+          <img class="card__img" src="img/duomo-ortigia-card.jpg" alt="Anteprima Piazza Duomo di Ortigia" />
+          <div class="card__body">
+            <div class="card__top">
+              <span class="pill">Siracusa</span>
+              <span class="pill">Ortigia</span>
+            </div>
+            <h3 class="card__title">Piazza Duomo</h3>
+            <p class="card__text">Un salotto barocco vicino al mare: perfetta al tramonto.</p>
+            <div class="card__actions">
+              <span class="btn btn--primary" style="padding:10px 14px">Scopri di più</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card reveal" data-tilt href="ix-aprile-taormina.html">
+          <img class="card__img" src="img/ix-aprile-taormina-card.jpg" alt="Anteprima Piazza IX Aprile" />
+          <div class="card__body">
+            <div class="card__top">
+              <span class="pill">Taormina</span>
+              <span class="pill">Panorama</span>
+            </div>
+            <h3 class="card__title">Piazza IX Aprile</h3>
+            <p class="card__text">Terrazza con vista su mare ed Etna: una cartolina siciliana.</p>
+            <div class="card__actions">
+              <span class="btn btn--primary" style="padding:10px 14px">Scopri di più</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split reveal">
+        <div>
+          <h3>Attività da vivere nelle piazze siciliane</h3>
+          <p>
+            Street photography, passeggiate serali, mercati e dettagli barocchi: le piazze sono il punto dove
+            la Sicilia si racconta.
+          </p>
+          <a class="btn btn--primary" href="attivita.html">Vai alle attività</a>
+        </div>
+        <div>
+          <img class="split__img" src="img/activity.jpg" alt="Attività nelle piazze siciliane" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__image-wrap">
+      <img src="img/footer-natura.jpg" alt="Immagine decorativa" class="footer__image-full">
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

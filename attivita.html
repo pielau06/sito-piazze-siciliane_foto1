@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Piazze di Sicilia — Attività</title>
+  <meta name="description" content="Sito sulle piazze siciliane: home, lista piazze e pagine dedicate." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+<header class="header">
+  <div class="container">
+    <div class="header__inner">
+      <a class="brand" href="index.html" aria-label="Vai alla Home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span>Piazze di Sicilia</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigazione principale">
+        <a href="index.html">Home</a>
+        <a href="piazze.html">Piazze</a>
+        <a href="attivita.html" aria-current="page">Attività</a>
+      </nav>
+
+      <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-mobile">
+        <span aria-hidden="true">☰</span>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <div id="nav-mobile" class="mobile" data-nav-mobile aria-label="Menu mobile">
+      <a href="index.html">Home</a>
+      <a href="piazze.html">Piazze</a>
+      <a href="attivita.html" aria-current="page">Attività</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenuto">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__wrap reveal">
+        <img class="page-hero__img" src="img/activity.jpg" alt="Attività nelle piazze siciliane" />
+        <div class="page-hero__overlay"></div>
+        <div class="page-hero__content">
+          <div>
+            <h1>Cosa fare nelle piazze siciliane</h1>
+            <p>Idee veloci: street photography, passeggiate serali, mercati e dettagli barocchi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="prose reveal">
+        <h2>Street photography</h2>
+        <p>Prova a catturare luce calda, ombre e dettagli in pietra. In Sicilia l’ora d’oro è pura magia.</p>
+
+        <h2>Visite guidate e barocco</h2>
+        <p>Molte piazze raccontano epoche diverse: esplora facciate, simboli e prospettive con una guida.</p>
+
+        <h2>Mercati e vita quotidiana</h2>
+        <p>Se sei vicino a un mercato, entra: colori, voci e profumi rendono la piazza un’esperienza completa.</p>
+
+        <h2>Serata in piazza</h2>
+        <p>Tra musica, passeggio e un gelato, la sera è il momento migliore per vivere l’atmosfera.</p>
+
+        <div class="meta">
+          <span class="pill">Foto al tramonto</span>
+          <span class="pill">Scarpe comode</span>
+          <span class="pill">Occhio alle ore di punta</span>
+          <span class="pill">Rispetta gli spazi</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__image-wrap">
+      <img src="img/footer-natura.jpg" alt="Immagine decorativa" class="footer__image-full">
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
